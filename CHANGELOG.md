@@ -1,3 +1,9 @@
+# Version 22.1.1
+
+## Bugfixes
+
+* Align source file headers with the declared MIT license
+
 # Version 22.1.0
 
 ## Features
